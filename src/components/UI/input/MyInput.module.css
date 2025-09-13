@@ -1,0 +1,28 @@
+.myInput {
+  border: none;
+}
+
+.myInputWrapper {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+.myInputCloseButton {
+  width: 20px; /* size of the circle */
+  height: 20px;
+  color: white;
+  border: none; /* remove default border */
+  border-radius: 50%; /* make it circular */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer; /* pointer cursor on hover */
+  font-size: 12px; /* size of "X" */
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
